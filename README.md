@@ -6,8 +6,8 @@
 
 <u>:woman_technologist: About Me :</u>
 - 👋 Hi, I’m Shantanu Jha, [@shantanu7112](https://github.com/shantanu7112)
-- 👀 I’m interested in Web development and Cloud Computing.
-- 🌱 I’m currently learning web development.
+- 👀 I’m interested in Backend development, Cloud Computing and Forward deployment engineering roles.
+- 🌱 I’m currently learning Front-end development.
 -  📫 you can reach me on: <br>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/shantanu-jha-a63b36199/)
