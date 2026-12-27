@@ -68,7 +68,5 @@ A system that will review GitHub pull requests, propose repairs and test them in
 ### :fire: My Stats
 
 <div align="center">
-  <img src="./profile/streak.svg" alt="GitHub Streak"/>
-  <br><br>
   <img src="./profile/top-langs.svg" alt="Top Languages"/>
 </div>
